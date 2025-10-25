@@ -6,6 +6,7 @@ import org.springframework.context.annotation.Configuration;
 import ru.netology.springBootDemo.model.DevProfile;
 import ru.netology.springBootDemo.model.ProductionProfile;
 import ru.netology.springBootDemo.model.SystemProfile;
+
 @Configuration
 public class JavaConfig {
     @Bean
